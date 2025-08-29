@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 240 15% 7%;
+    --foreground: 210 40% 98%;
+
+    --card: 240 12% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 240 12% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 271 81% 56%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 220 14% 20%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 14% 16%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 210 100% 56%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 56%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 14% 20%;
+    --input: 220 14% 16%;
+    --ring: 271 81% 56%;
+
+    /* Game-specific colors */
+    --game-gold: 45 100% 60%;
+    --game-gold-foreground: 240 15% 7%;
+    --game-emerald: 160 84% 39%;
+    --game-emerald-foreground: 210 40% 98%;
+    --game-ruby: 348 83% 47%;
+    --game-ruby-foreground: 210 40% 98%;
+    --game-sapphire: 217 91% 60%;
+    --game-sapphire-foreground: 210 40% 98%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(271 81% 56%), hsl(285 85% 65%));
+    --gradient-gold: linear-gradient(135deg, hsl(45 100% 60%), hsl(38 100% 50%));
+    --gradient-emerald: linear-gradient(135deg, hsl(160 84% 39%), hsl(140 70% 45%));
+    --gradient-ruby: linear-gradient(135deg, hsl(348 83% 47%), hsl(0 70% 50%));
+    --gradient-sapphire: linear-gradient(135deg, hsl(217 91% 60%), hsl(230 85% 65%));
+    --gradient-card: linear-gradient(145deg, hsl(240 12% 12%), hsl(240 12% 8%));
+    --gradient-bg: linear-gradient(135deg, hsl(240 15% 7%), hsl(250 20% 12%));
+
+    /* Shadows and glows */
+    --shadow-card: 0 8px 32px -8px hsl(240 15% 7% / 0.4);
+    --shadow-glow: 0 0 32px hsl(271 81% 56% / 0.3);
+    --shadow-gold-glow: 0 0 24px hsl(45 100% 60% / 0.4);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
